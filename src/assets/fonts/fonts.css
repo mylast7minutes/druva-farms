@@ -1,0 +1,46 @@
+@font-face {
+    font-family: "Montserrat Regular";
+    src: url("./Montserrat-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: "Montserrat Bold";
+    src: url("./Montserrat-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: "Abhaya Libre SemiBold";
+    src: url("./AbhayaLibre-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: "Abhaya Libre ExtraBold";
+    src: url("./AbhayaLibre-ExtraBold.woff2") format("woff2");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+
+
+  .font-abhaya-semibold {
+    font-family: 'Abhaya Libre SemiBold';
+  }
+  .font-abhaya-extrabold {
+    font-family: 'Abhaya Libre ExtraBold';
+  }
+  .font-montserrat-regular {
+    font-family: 'Montserrat Regular';
+  }
+  .font-montserrat-bold {
+    font-family: 'Montserrat Bold';
+  }
+
