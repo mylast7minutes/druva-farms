@@ -3,7 +3,7 @@ import { User } from "./icons/icons.jsx";
 export default function BlogPost({ image, title, url }) {
   return (
     <div className="flex flex-col gap-8">
-      <div>
+      <div className="relative">
         <img src={image} alt={title} className="w-full" />
         <div className="absolute bottom-2 left-2 bg-white shadow-md rounded-md text-center px-2 py-1">
           <p className="text-lg font-bold text-gray-800 leading-none">2</p>

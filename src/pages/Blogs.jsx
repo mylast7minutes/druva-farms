@@ -15,12 +15,12 @@ export default function Blogs() {
       <div className="h-48"></div>
 
       <div className="max-w-7xl flex items-center m-auto justify-between">
-        <button className="bg-[#00B207] flex gap-2 px-6 py-2 rounded-full">
+        {/* <button className="bg-[#00B207] flex gap-2 px-6 py-2 rounded-full">
           <span className="font-montserrat-regular text-[18px] text-white ">
             Filter
           </span>
           <FilterIcon></FilterIcon>
-        </button>
+        </button> */}
 
         <div className="flex gap-2 items-center">
           <label
@@ -49,33 +49,35 @@ export default function Blogs() {
         {" "}
         <BlogPost
           image={blog1}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={
+            "The Hidden Power of Organic Greens: Why Leafy Vegetables Deserve the Spotlight"
+          }
+          url={"/blog/1"}
         ></BlogPost>{" "}
         <BlogPost
           image={blog2}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={"5 Reasons Why Organic Fruits Are Worth Every Bite"}
+          url={"/blog/2"}
         ></BlogPost>{" "}
         <BlogPost
           image={blog3}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={"From Soil to Supper: The Journey of an Organic Vegetable"}
+          url={"/blog/3"}
         ></BlogPost>
         <BlogPost
           image={blog1}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={"Why Choosing Organic Food Is a Smart Move for Your Health"}
+          url={"/blog/4"}
         ></BlogPost>{" "}
         <BlogPost
           image={blog2}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={"How Organic Farming Helps Save the Planet"}
+          url={"/blog/5"}
         ></BlogPost>{" "}
         <BlogPost
           image={blog3}
-          title={"Random title to fill space"}
-          url={"/"}
+          title={"5 Easy Ways to Add Organic Food to Your Everyday Life"}
+          url={"/blog/6"}
         ></BlogPost>
       </div>
 
@@ -97,9 +99,9 @@ export default function Blogs() {
             <img src={blog1} alt="" className="max-w-3xl" />
             <div className="flex flex-col gap-2 max-w-3xl">
               <span className="font-abhaya-semibold text-[24px]">
-                The Hidden Power Of Organic Greens:
+                The Hidden Power Of Organic Greens
               </span>
-              <a href="#" className="font-montserrat-bold text[18px]">
+              <a href="/blog/1" className="font-montserrat-bold text[18px]">
                 Read more
               </a>
             </div>
@@ -108,9 +110,9 @@ export default function Blogs() {
             <img src={blog2} alt="" className="max-w-3xl" />
             <div className="flex flex-col gap-2 max-w-3xl">
               <span className="font-abhaya-semibold text-[24px]">
-                Reasons Why Organic Fruits Are Worth Every Bite:
+                Reasons Why Organic Fruits Are Worth Every Bite
               </span>
-              <a href="#" className="font-montserrat-bold text[18px]">
+              <a href="/blog/2" className="font-montserrat-bold text[18px]">
                 Read more
               </a>
             </div>
@@ -119,9 +121,9 @@ export default function Blogs() {
             <img src={blog3} alt="" className="max-w-3xl" />
             <div className="flex flex-col gap-2 max-w-3xl">
               <span className="font-abhaya-semibold text-[24px]">
-                Organic Fruits. Healthy Living. Clean and Eco-Friendly Choices.
+                Organic Fruits. Healthy Living. Clean and Eco-Friendly Choices
               </span>
-              <a href="#" className="font-montserrat-bold text[18px]">
+              <a href="/blog/3" className="font-montserrat-bold text[18px]">
                 Read more
               </a>
             </div>
